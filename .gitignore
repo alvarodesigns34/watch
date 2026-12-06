@@ -1,0 +1,7 @@
+node_modules/
+review/
+dist/assets/*.raw.glb
+production/*.png
+production/*.blend1
+
+__pycache__/
